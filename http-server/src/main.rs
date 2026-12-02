@@ -30,7 +30,10 @@ fn handle_connection(mut stream: TcpStream)
 }
 
 fn main() {
-    let listener = TcpListener::bind("127.0.0.1:7878").unwrap();
+    let ip = "127.0.0.1:7878";
+
+    println!("Server at: {ip}");
+    let listener = TcpListener::bind(ip).unwrap();
 
     for stream in listener.incoming() {
         let stream = stream.unwrap();
