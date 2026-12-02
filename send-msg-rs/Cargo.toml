@@ -1,5 +1,5 @@
 [package]
-name = "router-rs"
+name = "send-msg-rs"
 version = "0.1.0"
 edition = "2024"
 
@@ -7,3 +7,4 @@ edition = "2024"
 axum = "0.7"
 tokio = { version = "1.54.0", features = ["full"] }
 askama = "0.12"
+
